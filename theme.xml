@@ -1,10 +1,18 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!-- 
 Theme: CarbonX
 Author: SMD © 2024
 -->
 <theme>
   <formatVersion>7</formatVersion>
+
+  <!-- Explicit selection makes the compact layout available from theme settings. -->
+  <subset name="crt240p" displayName="240p">
+    <include name="auto" displayName="Automatic" />
+    <include name="on" displayName="Enabled" />
+  </subset>
+  <include>./240p-layout.xml</include>
+
   <view name="screen">
    <text name="clock">
       <color>ffffff</color>
@@ -85,7 +93,7 @@ Author: SMD © 2024
       <iconColor>ffffff</iconColor>
     </helpsystem>
     <image name="logo">
-      <path>./art/${system.theme}.svg</path>
+      <path>${themePath}/art/${system.theme}.png</path><path>${themePath}/art/${system.theme}.svg</path>
       <!-- <verticalAlignment>bottom</verticalAlignment> -->
     </image>
     <text name="logoText">
@@ -291,6 +299,6 @@ Author: SMD © 2024
     <include name="carbon5">./assets/Carbon5.xml</include>
     <include name="carbon6">./assets/Carbon6.xml</include>
   </subset>
+  <!-- Native 240p CRT layout; preserve the original layout at other sizes. -->
+  <include if="${crt240pEnabled} == 1">./240p-320x240.xml</include>
 </theme>
-
-SMD © 2024

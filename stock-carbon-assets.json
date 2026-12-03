@@ -1,0 +1,3801 @@
+{
+  "sourceRepository": "https://github.com/fabricecaruso/es-theme-carbon",
+  "stockArchiveCommit": "01490373475d1622e3fe90505cf294c0ad885976",
+  "standardArtPreservesSource": true,
+  "private240pChanges": "Empty-margin crops, bounded fitting, optional light backing; original shapes and colors preserved",
+  "logos": [
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "3dsen",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/3dsen.png",
+      "standardSha256": "1df3efdf7a6f61e45ce5be2c25c7e746b5f8b4cd26257e0639cb7dd40bbaa21e",
+      "catalogName": "3dsen",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        27,
+        90,
+        818,
+        342
+      ],
+      "intrinsicSize": [
+        791,
+        252
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/3dsen.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/3dsen.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "64dd",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/n64dd.svg",
+      "standardSha256": "0709704f9033b4181be686049e75277353fc85f283f624eaef41d9100c9afeb6",
+      "catalogName": "64dd",
+      "aliasOf": "n64dd",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1608.5
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/64dd.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/64dd.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "aae",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aae-w.svg",
+      "standardSha256": "ccd3e2c31f7736d938f034f241aa740344b6ca0fe3640600257e3ddcde90cb61",
+      "catalogName": "aae",
+      "aliasOf": null,
+      "crop": [
+        12.544737083767032,
+        8.615006819391436,
+        124.90451681515853,
+        61.282231642495304
+      ],
+      "intrinsicSize": [
+        277.69343927600005,
+        136.24546257599997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/aae.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/aae.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "aarch",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aarch-w.svg",
+      "standardSha256": "62b6025585a205444b3aee3f8201ba82ecb54c7e52aa2d60ff14c7fc7c6b9fe6",
+      "catalogName": "aarch",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        802.028015,
+        169.334
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/aarch.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/aarch.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "abuse",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/abuse.png",
+      "standardSha256": "85926ec253de30842e53d2027fa2ab44bd9f2f350e5567d2c1c5e1f7afabfa31",
+      "catalogName": "Abuse",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        747,
+        153
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/abuse.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/abuse.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "acclaim",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/acclaim-w.svg",
+      "standardSha256": "2a17466a4f08466deace1764fd5fcc1454f2657e241e1c66ce2d7531416cb3c5",
+      "catalogName": "acclaim",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1300.39099,
+        300
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/acclaim.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/acclaim.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "aleck64",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aleck64.png",
+      "standardSha256": "1d94e2c7c9590ee7efc23f39f6c97ce11c9597c49e7c457fb0e1c484d85c4675",
+      "catalogName": "aleck64",
+      "aliasOf": null,
+      "crop": [
+        13,
+        11,
+        653,
+        253
+      ],
+      "intrinsicSize": [
+        640,
+        242
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/aleck64.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/aleck64.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "alg",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/alg-w.svg",
+      "standardSha256": "25389e0a829038f14d98e726d8c9f7771d59086c006b1897cedc8b5649880c56",
+      "catalogName": "alg",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        533.333008,
+        256.201996
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/alg.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/alg.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "alphadenshi",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/alphadenshi-w.svg",
+      "standardSha256": "a7ca1bc38344c998e4164e3b5fb006661e7989b1aadf697cf83f73d08937e008",
+      "catalogName": "alphadenshi",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        400
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/alphadenshi.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/alphadenshi.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "amazon",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amazon.svg",
+      "standardSha256": "e89c922fd815f59e77beb34d9c7bc76e6252c26b3e5dcbea1a259854100e9d54",
+      "catalogName": "amazon",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2090,
+        560.299988
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/amazon.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/amazon.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "amcoe",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amcoe.svg",
+      "standardSha256": "f9e517817670de0e3ba8d77ba20ae88313b5dd5eecc7807ea6a77b153ef4f8e6",
+      "catalogName": "amcoe",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        608.994019,
+        184.348007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/amcoe.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/amcoe.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "amiga600",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amiga600.svg",
+      "standardSha256": "665af7a5a0494b185bbd715ad37d265cb0e37589a5905e2cc02ceef542bcdc37",
+      "catalogName": "amiga600",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600.505005,
+        131.065002
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/amiga600.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/amiga600.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "apogee",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogee.svg",
+      "standardSha256": "b79c16eb17fde6e03beac1f740655efc9e1d0cedf20eb735d501557f66f62768",
+      "catalogName": "apogee",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        31.3124802,
+        600.0,
+        236.3299878
+      ],
+      "intrinsicSize": [
+        600,
+        236.3299878
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/apogee.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/apogee.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "apogeesoftware",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogeesoftware.png",
+      "standardSha256": "19e7a5a5890c55f44d345d6f2dc3c7c221c60b0fc0d2be6dad55fe143285db29",
+      "catalogName": "apogeesoftware",
+      "aliasOf": null,
+      "crop": [
+        3,
+        0,
+        576,
+        300
+      ],
+      "intrinsicSize": [
+        573,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/apogeesoftware.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/apogeesoftware.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "appleios",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/appleios.svg",
+      "standardSha256": "ebb73cea1be3669646453de4703748fc3b3285ac5e83a4c8e41bb2a4521012c6",
+      "catalogName": "appleios",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        682.666687,
+        352.266663
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/appleios.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/appleios.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "aquarius",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aquarius-w.svg",
+      "standardSha256": "493cfbfe48cb1820d73017313ca732cff597c6c39ffd7e2b11d802a16e5bd06e",
+      "catalogName": "aquarius",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        963.22699,
+        210.800003
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/aquarius.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/aquarius.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "astrocde",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/astrocade.svg",
+      "standardSha256": "306dc313bc16efdcf670d00388d400af75f1701adb451c5415031b385bfa4ccf",
+      "catalogName": "astrocde",
+      "aliasOf": "astrocade",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        47
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/astrocde.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/astrocde.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "atari",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atari.svg",
+      "standardSha256": "4d67afe7c4626c51f775eb406f13f14062a38bb27b047ad5e72950a9168f8560",
+      "catalogName": "atari",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        946.612,
+        342.856995
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/atari.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/atari.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "atari8bit",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atari8bit-w.svg",
+      "standardSha256": "01e37add9001f2bf74de73582ed04f46e24d24561d107aaa90a5e0b70c280171",
+      "catalogName": "atari8bit",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        575,
+        128
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/atari8bit.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/atari8bit.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "atlus",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atlus.svg",
+      "standardSha256": "c89a4fb5edd79a0c9e9386099cfc3f749d30b36e337b7c81279f0d853ddcd8b0",
+      "catalogName": "atlus",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000.99902,
+        264.854004
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/atlus.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/atlus.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "auto-runandgun",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-runandgun.png",
+      "standardSha256": "25d715fde09cb8eeab1a1087c5c3742c8f76b6fbd5c4a176fa8683bc7f5dfcbc",
+      "catalogName": "auto-runandgun",
+      "aliasOf": null,
+      "crop": [
+        95,
+        19,
+        941,
+        512
+      ],
+      "intrinsicSize": [
+        846,
+        493
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/auto-runandgun.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/auto-runandgun.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "auto-spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-spinner.png",
+      "standardSha256": "430b412b943e2a2c6b9609b01bee190beb280e6aed40ed5cf683436a978f4025",
+      "catalogName": "auto-spinner",
+      "aliasOf": null,
+      "crop": [
+        26,
+        4,
+        676,
+        169
+      ],
+      "intrinsicSize": [
+        650,
+        165
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/auto-spinner.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/auto-spinner.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "auto-trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "auto-trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/auto-trackball.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/auto-trackball.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "banpresto",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/banpresto-w.svg",
+      "standardSha256": "6be4f40e3f7978e0352f38e88acffbe02c49b195ce9c0c299a14b47ef8f5c6f3",
+      "catalogName": "banpresto",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        209.212006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/banpresto.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/banpresto.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "bbc",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/bbcmicro.svg",
+      "standardSha256": "9ac07308cd29ec8dec1e3f74e4c724849d7699d6b2fe87a2f14ecb307e03fa00",
+      "catalogName": "bbc",
+      "aliasOf": "bbcmicro",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        508.200012
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/bbc.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/bbc.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "bennugd",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bennugd.svg",
+      "standardSha256": "790239fd96d3fdf133223ca717eedb476f216c94cd3b10569081a84b8eee8859",
+      "catalogName": "Bennu Game Development",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2000,
+        2000
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/bennugd.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/bennugd.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "bstone",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bstone.png",
+      "standardSha256": "28d37d09df59f4045a2df6d1281c466808ac318aad9cd282bbd84da1a1860917",
+      "catalogName": "Blake Stone",
+      "aliasOf": null,
+      "crop": [
+        13,
+        6,
+        590,
+        79
+      ],
+      "intrinsicSize": [
+        577,
+        73
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/bstone.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/bstone.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "capcom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/capcom.svg",
+      "standardSha256": "a1f26482f3b836ea53b7e9d70a0a6eb2247615c38af87bc2068a64dc25005338",
+      "catalogName": "capcom",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        461.135986,
+        160.901001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/capcom.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/capcom.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "cassettevision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cassettevision-w.svg",
+      "standardSha256": "048a77878ba49ff4b385e7f0a1b04d426d7de10e82edcdcd27fca3692eacdf7d",
+      "catalogName": "Cassette Vision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2558.48901,
+        462.493988
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/cassettevision.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/cassettevision.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "cave3rd",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cave3rd.svg",
+      "standardSha256": "7b86e3dd456fc3f0ccaf180198794ae8a73b5a15202dab7c6c6ee0de7b433c9a",
+      "catalogName": "Cave CV1000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        388.808014,
+        169.962997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/cave3rd.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/cave3rd.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "cdogs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cdogs.svg",
+      "standardSha256": "9c7c538895db43a8f59f1d5b99ab41e90f6fc747a70d41941ba9e39a61ad6e95",
+      "catalogName": "C-Dogs SDL",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        269.828003,
+        169.158997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/cdogs.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/cdogs.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "centurye",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/centurye-w.svg",
+      "standardSha256": "1b2c8ef88ae64c149708641146ef31ebf3e4e99c3b9819430c691af214e037a8",
+      "catalogName": "centurye",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        569.914612,
+        211.098099
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/centurye.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/centurye.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "cgenie",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cgenie.svg",
+      "standardSha256": "0e2bb658052cf71a5c1f96fd25788199840b73bed37775f8e8e3c3256042ce06",
+      "catalogName": "Colour Genie",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        39.229998800000004,
+        600.0,
+        220.54999719999998
+      ],
+      "intrinsicSize": [
+        600,
+        220.54999719999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/cgenie.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/cgenie.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "cinematronics",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cinematronics.svg",
+      "standardSha256": "3ac775f6630c81b7654bd2e93523db9de71463a779bd636ebf064a8d3209b6a2",
+      "catalogName": "cinematronics",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        630.04303,
+        165.667007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/cinematronics.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/cinematronics.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "coleco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/coleco.svg",
+      "standardSha256": "8b0ab3cf0cb3f29d62b647fda4c8c1da1d09121f5e205934a1f89cdd59eb849d",
+      "catalogName": "coleco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        371,
+        89
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/coleco.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/coleco.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "comad",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/comad.svg",
+      "standardSha256": "45e2df95b41622809a9c6f914682833ca0cc97fd65295ba5ecf6ad6715eb470d",
+      "catalogName": "comad",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        429.561005,
+        162.072998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/comad.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/comad.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "commanderx16",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/commanderX16-w.svg",
+      "standardSha256": "c4ab479086800491633eb69525f6cfb6b63d9c13a6095246c01c9cade96c6b85",
+      "catalogName": "Commander X16",
+      "aliasOf": null,
+      "crop": [
+        9.220987332866928,
+        6.494072027036767,
+        191.67500681576638,
+        25.643062754719764
+      ],
+      "intrinsicSize": [
+        724.440916196,
+        96.918655096
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/commanderx16.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/commanderx16.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "crvision",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/creativision.svg",
+      "standardSha256": "842455438d2ca7738ddc33b62afe3e05654b2d2c22064f94f319529aca893135",
+      "catalogName": "crvision",
+      "aliasOf": "creativision",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        773.359985
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/crvision.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/crvision.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "darkforces",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/darkforces.png",
+      "standardSha256": "c1116222988b679b913aaff2fbf5b6f1a87e2385099ef8b12ab80d718df1cbbd",
+      "catalogName": "darkforces",
+      "aliasOf": null,
+      "crop": [
+        4,
+        82,
+        797,
+        305
+      ],
+      "intrinsicSize": [
+        793,
+        223
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/darkforces.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/darkforces.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "dataeast",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dataeast.svg",
+      "standardSha256": "3fc227c82cd1e6833d4922edd664b45bbec6a3b76c63d8899ede1e5748f8ce3e",
+      "catalogName": "dataeast",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        352.445007,
+        153.001007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/dataeast.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/dataeast.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "dice",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dice-w.svg",
+      "standardSha256": "e6ce068fa4e9e445e0755a84747b20e5dcd48a3de0256ed9ca7afea8ce377ca6",
+      "catalogName": "DICE",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        640,
+        213.332993
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/dice.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/dice.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "dxx-rebirth",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dxx-rebirth.svg",
+      "standardSha256": "53211626b7adc3a57e1c546263a8ababf4049ccccdaa1765ad49e8fe91f714f4",
+      "catalogName": "DXX Rebirth",
+      "aliasOf": null,
+      "crop": [
+        21.158457643460714,
+        38.53272439789525,
+        605.9981224130369,
+        108.81051975226033
+      ],
+      "intrinsicSize": [
+        605.998146716,
+        108.810524116
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/dxx-rebirth.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/dxx-rebirth.svg",
+      "contrastBacking": true
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "dynavision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dynavision.svg",
+      "standardSha256": "bf62b0bc52870b6f22b85da1e050f80d10e238e22e5453ac582c864b4e00c584",
+      "catalogName": "dynavision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        900,
+        87
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/dynavision.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/dynavision.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "dynax",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dynax.svg",
+      "standardSha256": "6f10b87d89ccab9118255647325179f979295c6ebaecf38851c852368d8180d3",
+      "catalogName": "dynax",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1120.20398,
+        157.528
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/dynax.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/dynax.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "eagames",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/eagames.svg",
+      "standardSha256": "d4cf220b50bb11b4f80ae4cfc3f7f3998c82fb6df385f87dd52aa6a49cda3579",
+      "catalogName": "eagames",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        1000.00098
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/eagames.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/eagames.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "ecwolf",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ecwolf.svg",
+      "standardSha256": "ffb054a2c1eb3a2a97963c48ff8152653723da905062b452983d0ae9ccf86b51",
+      "catalogName": "ECWolf",
+      "aliasOf": null,
+      "crop": [
+        108.396168,
+        0.0,
+        393.162758,
+        215.0
+      ],
+      "intrinsicSize": [
+        393.162758,
+        215
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/ecwolf.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/ecwolf.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "eighting",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/eighting-w.svg",
+      "standardSha256": "db49d110a99c29f47052024015ded27e7ddd1ba8f2a3250bc3f3483526a678b7",
+      "catalogName": "eighting",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        377.294006,
+        158.766006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/eighting.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/eighting.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "enterprise",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/enterprise.svg",
+      "standardSha256": "4933dfacd2f4545a31c0b5d870c7f7fcd851bc77135f984cfec00c5b5f59ce5a",
+      "catalogName": "Enterprise",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1056,
+        326.399994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/enterprise.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/enterprise.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "epic",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/epic.svg",
+      "standardSha256": "f1abaacefc74a624aa6d257ed7261cc545bceee9810af064ebf3a4221b3b6488",
+      "catalogName": "epic",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        647.166992,
+        750.97699
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/epic.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/epic.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "etlegacy",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/etlegacy.png",
+      "standardSha256": "a02a62d39adcff3aa4bfad60b70d2c90fcbfed026de461a3712895320d1f5749",
+      "catalogName": "Wolfenstein - Enemy Territory",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0,
+        0,
+        511,
+        182
+      ],
+      "intrinsicSize": [
+        511,
+        182
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/etlegacy.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/etlegacy.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "exidy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/exidy.svg",
+      "standardSha256": "c98cca467d49609788c9d418ac6aa4d07315ba6c247f0719182d663bea284e38",
+      "catalogName": "exidy",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        238.158997,
+        158.255005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/exidy.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/exidy.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "exl100",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/exl100.svg",
+      "standardSha256": "2e6632b13265eed08a7c54673ca15c1194dc7cfaf455070cf73d5d4bcb7bc448",
+      "catalogName": "exl100",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.8336117,
+        600.0,
+        247.96641929999998
+      ],
+      "intrinsicSize": [
+        600,
+        247.96641929999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/exl100.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/exl100.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "fallout1-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout1-ce.svg",
+      "standardSha256": "f499dfba6024467ae6913ddeec8905f3d6a424514b28dbd2cb266e086c57ba03",
+      "catalogName": "Fallout Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        33.129801199999996,
+        699.055688,
+        314.28019680000006
+      ],
+      "intrinsicSize": [
+        699.055688,
+        314.28019680000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/fallout1-ce.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/fallout1-ce.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "fallout2-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout2-ce.svg",
+      "standardSha256": "208c1305e753f18f09242fba8747dc71eb3b08f571b9de7061f98465108a2b72",
+      "catalogName": "Fallout 2 Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.699999199999997,
+        700.0,
+        340.59683880000006
+      ],
+      "intrinsicSize": [
+        700,
+        340.59683880000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/fallout2-ce.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/fallout2-ce.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "flatpak",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/flatpak-w.svg",
+      "standardSha256": "b79a28538b2926fb5ed7ae6a1b2e058c6fe053cbf999a9b26344c697ac9e753a",
+      "catalogName": "Applications",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        616.104004,
+        155.539993
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/flatpak.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/flatpak.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "fmtownsmarty",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fmtownsmarty.svg",
+      "standardSha256": "3ae1aa2e0711ad1ebe70ba3991414ed53962ab59db32d1c02aa2d7d708c77379",
+      "catalogName": "fmtownsmarty",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        400,
+        144.348007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/fmtownsmarty.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/fmtownsmarty.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "freejdme",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/freejdme.svg",
+      "standardSha256": "c521705feed2373fc1933e1fca7a05a3d8d5e3db713b682845f7b23c37ff3f92",
+      "catalogName": "freejdme",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1337,
+        720
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/freejdme.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/freejdme.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "fury",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fury.png",
+      "standardSha256": "6360bb995ac3dd4774053e3a8ef2e5820a92e7d5536e56f620562cbd9fc75823",
+      "catalogName": "Ion Fury",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        500,
+        130
+      ],
+      "intrinsicSize": [
+        500,
+        130
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/fury.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/fury.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gaelco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gaelco.svg",
+      "standardSha256": "9a4e15d336638049b5596b1727a5c406966bc49373deea4d65fd1b0f522f591d",
+      "catalogName": "Gaelco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        454.153992,
+        162.684998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gaelco.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gaelco.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gamegearh",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/ggh.svg",
+      "standardSha256": "c03997597eb38765ece9741703cdb64c7925eb0a73a180d0f76078ffaec2b81b",
+      "catalogName": "gamegearh",
+      "aliasOf": "ggh",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        44
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gamegearh.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gamegearh.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gb-msu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gb-msu.svg",
+      "standardSha256": "deff8c5de554a01a00e94436b5deda03a65cf14767488c9122e77548f213436c",
+      "catalogName": "gb-msu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3747.53003,
+        512.794006
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gb-msu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gb-msu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gba2players",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gba2players.svg",
+      "standardSha256": "59c41f1f420606b4ba1b81b33aa475d68526b0bd72d8577480c0fda73882f5db",
+      "catalogName": "gba2players",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1503.68347
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gba2players.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gba2players.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gbahack",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/gbah.svg",
+      "standardSha256": "e4882dbf9c4c34091440729832d541ad4df502430fdc74efc2a428444e332f93",
+      "catalogName": "gbahack",
+      "aliasOf": "gbah",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        87
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gbahack.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gbahack.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gemrb",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gemrb.png",
+      "standardSha256": "f7973a9c48a5c12526e576eb72195383e16526441375f2819986204e9a1d88b3",
+      "catalogName": "gemrb",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        911,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gemrb.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gemrb.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gmloader",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gmloader.svg",
+      "standardSha256": "2831b270bbfd23fb86377f0920bb616afa3ec2061c99df4509bbace5004666a6",
+      "catalogName": "gmloader",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1133.85828,
+        318.0737
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gmloader.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gmloader.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gog",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gog-w.svg",
+      "standardSha256": "4f25f0de420a498482412b93dd7c1e5e3ebe6d1c1269ddbd4ff71a971149ad39",
+      "catalogName": "gog",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        75.3860016,
+        91.9850006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gog.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gog.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gong",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gong.svg",
+      "standardSha256": "c1106e7ab561ec722b10f40cd41af15dfa137575dfb272cf6c811978ed1fdedc",
+      "catalogName": "Pong",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        700,
+        340
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gong.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gong.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "gottlieb",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gottlieb-w.svg",
+      "standardSha256": "a6feef94119f67c3ff0c6551f97e4eb6febfc96738b8567c9cb2bb644c04b3bb",
+      "catalogName": "gottlieb",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        821.000015,
+        6000.0,
+        1356.999985
+      ],
+      "intrinsicSize": [
+        600,
+        135.6999985
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/gottlieb.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/gottlieb.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "hbmame",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hbmame.svg",
+      "standardSha256": "b315c336eadcbd353bf15aa2206670bd0a5dce8aed7511f97a0b3e54f961a5e0",
+      "catalogName": "hbmame",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        655.601013,
+        158.337997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/hbmame.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/hbmame.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "hcl",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hcl.svg",
+      "standardSha256": "01b181867f920c105559e57d0dc7b7e39cd84142a55f3be8e2eeb30f5ae33a91",
+      "catalogName": "Hydra Castle Labyrinth",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        348.041565,
+        219.016068
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/hcl.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/hcl.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "heroic",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/heroic.png",
+      "standardSha256": "d81485864a5da35f68d4283d024ee419ce811a35e0a596857a7612f037248f96",
+      "catalogName": "heroic",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        156
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/heroic.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/heroic.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "hikaru",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hikaru.svg",
+      "standardSha256": "e282840992b88bfa97238d0b32fa1cf3464d2d5fa608d45e4b69e4f8bb222414",
+      "catalogName": "Hikaru",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1920,
+        784
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/hikaru.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/hikaru.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "homebrew",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/homebrew.svg",
+      "standardSha256": "72d475e81de3065b7896ccbab8495b7b2d52f5aa0ef1c381ece44a461905f0a8",
+      "catalogName": "homebrew",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        415.799988,
+        191.528
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/homebrew.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/homebrew.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "hurrican",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hurrican.png",
+      "standardSha256": "8cb358a9b8dc30876df6d6aaf97d525966871ec7604a11260d5f26c077eca1b9",
+      "catalogName": "Hurrican",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0,
+        0,
+        566,
+        153
+      ],
+      "intrinsicSize": [
+        566,
+        153
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/hurrican.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/hurrican.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "ibmpc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ibmpc.svg",
+      "standardSha256": "a3c71b5b0345036090912ff9e5f93bd8b99971329ccb254f5fe3f498c62d8b4f",
+      "catalogName": "ibmpc",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        619,
+        274
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/ibmpc.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/ibmpc.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "igs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/igs.svg",
+      "standardSha256": "4971ad5be2eaceeea09972a11f3d2d8e722aaf1a8275c9b8301fd038bb7664f1",
+      "catalogName": "igs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        194.714996,
+        164.011993
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/igs.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/igs.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "incredibletech",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/incredibletech-w.svg",
+      "standardSha256": "2ccd992bad538ca07cbb11ba1cc9a6fb4fbea9e990914eda57204ec697aa050b",
+      "catalogName": "incredibletech",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        459.740997,
+        173.128006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/incredibletech.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/incredibletech.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "internet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/internet.svg",
+      "standardSha256": "4d117b9b9c43b8c986c7f866f27f9689178b24b5d9e83c0e7c333cdda7b4665a",
+      "catalogName": "internet",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1038,
+        333
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/internet.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/internet.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "iortcw",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/iortcw-w.svg",
+      "standardSha256": "f64e5d0e97e9749429ba51d399a84d82238c825cfd47a86968dd320eec968833",
+      "catalogName": "iortcw",
+      "aliasOf": null,
+      "crop": [
+        11.891147919999998,
+        13.072,
+        219.67085508,
+        64.19973678
+      ],
+      "intrinsicSize": [
+        219.67085508,
+        64.19973678
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/iortcw.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/iortcw.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "iqueplayer",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/iqueplayer.svg",
+      "standardSha256": "f18a64cbd58f340ea287a6ff1b8f55de91155bc7a6475db84330efb7fe4e9f3e",
+      "catalogName": "iqueplayer",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        768,
+        337
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/iqueplayer.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/iqueplayer.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "irem",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/irem.svg",
+      "standardSha256": "45c42c3b58ad4d31934e4d0a4e7509aad6b9025ae0d15f3950595a621fcca85b",
+      "catalogName": "irem",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        431.993011,
+        164.848999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/irem.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/irem.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "jaleco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/jaleco-w.svg",
+      "standardSha256": "f259b0553fca2d81189d76c83f8484f7f9b627e4dd0f3ced4f34573808936cf0",
+      "catalogName": "jaleco",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        544.737976,
+        166.399994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/jaleco.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/jaleco.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "jupace",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/jupace.svg",
+      "standardSha256": "3d25647e18e25339fa886343e287b9c1e59e0b6e4b2d3e1eb47c0387acc8afe4",
+      "catalogName": "jupace",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        44.2,
+        600.0,
+        211.60000000000002
+      ],
+      "intrinsicSize": [
+        600,
+        211.60000000000002
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/jupace.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/jupace.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "kaneko",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/kaneko.svg",
+      "standardSha256": "c275202badc86b4e6957337a8dea94fd6f47723e7de5d1d5c9b8d36e67d855fc",
+      "catalogName": "kaneko",
+      "aliasOf": null,
+      "crop": [
+        56.109367868,
+        24.934368667999998,
+        505.856268964,
+        104.921267164
+      ],
+      "intrinsicSize": [
+        505.856268964,
+        104.921267164
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/kaneko.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/kaneko.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "karaoke",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/karaoke.png",
+      "standardSha256": "27ddcf2733bba0e03280f9b2636e20617eef96a61680516c7f3f8a9082f834af",
+      "catalogName": "karaoke",
+      "aliasOf": null,
+      "crop": [
+        0,
+        6,
+        594,
+        338
+      ],
+      "intrinsicSize": [
+        594,
+        332
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/karaoke.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/karaoke.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "konami",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konami.svg",
+      "standardSha256": "cc4808498dc623d51eccb1809d5775319b7cb0df44c0850b7ab65c1b1d03ab84",
+      "catalogName": "konami",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        362.989014,
+        400
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/konami.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/konami.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "konamigq",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigq.svg",
+      "standardSha256": "8680098ed9372b1cf47179b0cfec92764da8a51acff1dcd427dfd80651272931",
+      "catalogName": "Konami GQ",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        322.5,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/konamigq.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/konamigq.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "konamigv",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigv.svg",
+      "standardSha256": "256292f420b88ae9b1b094a04ad4bd17ce179902be073de461aebe50f55cf712",
+      "catalogName": "Konami GV",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        308.399994,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/konamigv.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/konamigv.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "lightgun",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/auto-lightgun.svg",
+      "standardSha256": "cafd2ff1580b544bdbfc17da27ea00038c87c146197ace2bdc2b36c33e1bab06",
+      "catalogName": "lightgun",
+      "aliasOf": "auto-lightgun",
+      "crop": [
+        25.3753361,
+        1.8327096899999997,
+        152.8036589,
+        37.45041101
+      ],
+      "intrinsicSize": [
+        152.8036589,
+        37.45041101
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/lightgun.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/lightgun.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "lindbergh",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/lindbergh-w.svg",
+      "standardSha256": "5c1f9a195c5a19af1795b46bf45d3d1bfb38ccade47449e7c6cd6e7344e5b9ea",
+      "catalogName": "Sega Lindbergh",
+      "aliasOf": null,
+      "crop": [
+        2.444764599999999,
+        43.4099783,
+        1064.9147953999998,
+        153.1500367
+      ],
+      "intrinsicSize": [
+        1064.9147953999998,
+        153.1500367
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/lindbergh.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/lindbergh.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "linux",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/linux.png",
+      "standardSha256": "61b2512ce28337746f109cc370f6ef85a25a31ae1328557d58e35901c04963b9",
+      "catalogName": "linux",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        16,
+        17,
+        2973,
+        940
+      ],
+      "intrinsicSize": [
+        2957,
+        923
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/linux.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/linux.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "loopy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/loopy.svg",
+      "standardSha256": "5f193c439932567356f6506d05aba727fc28e543b79d0c749844d03c0b0410fd",
+      "catalogName": "Casio Loopy",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.96094,
+        831.791992
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/loopy.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/loopy.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "makecode",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/makecode.svg",
+      "standardSha256": "da15c1319f0b5a7e42ff5df24879e1145e03583d7ab331d86faaadeb7d59a24b",
+      "catalogName": "makecode",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        233
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/makecode.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/makecode.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "mame4all",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mame4all.svg",
+      "standardSha256": "b5a36bc4e40612e483f5a4929f1a1217596796603714997c0c676d5f657e5f7c",
+      "catalogName": "mame4all",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800.103027,
+        161.477005
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/mame4all.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/mame4all.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "megadrive-msu",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/msu-md.svg",
+      "standardSha256": "acf2f6f0bf2e2cf357d69515075373e02f31ae3095e14559bd260267974663fb",
+      "catalogName": "MSU-MD",
+      "aliasOf": "msu-md",
+      "crop": null,
+      "intrinsicSize": [
+        272.670013,
+        135
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/megadrive-msu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/megadrive-msu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "megadrivemsu",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/msu-md.svg",
+      "standardSha256": "acf2f6f0bf2e2cf357d69515075373e02f31ae3095e14559bd260267974663fb",
+      "catalogName": "megadrivemsu",
+      "aliasOf": "msu-md",
+      "crop": null,
+      "intrinsicSize": [
+        272.670013,
+        135
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/megadrivemsu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/megadrivemsu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "megaplay",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/megaplay.svg",
+      "standardSha256": "16847eb036076071b75f4795445a914bd343d8737c0f18520857da90bfd67778",
+      "catalogName": "megaplay",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        378.390991,
+        169.645004
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/megaplay.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/megaplay.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "megatech",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/megatech.svg",
+      "standardSha256": "3b819369b7da28e4ae9d14e44df090a4ed79a6e6b1028fd1b17cd83fd0b7769e",
+      "catalogName": "megatech",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        174
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/megatech.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/megatech.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "midway",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/midway-w.svg",
+      "standardSha256": "d8a25ad79df24c839887cb881de2530198c1c49cb49b6e83ce888ea577c78b63",
+      "catalogName": "midway",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        6.801832999999999,
+        6.8010986,
+        386.397129,
+        108.4224614
+      ],
+      "intrinsicSize": [
+        386.397129,
+        108.4224614
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/midway.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/midway.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "mikrosha",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mikrosha.svg",
+      "standardSha256": "211069ab6d9e9b32bd2335ab8e6a5f499a4e61bd257c57dbce1bf67b34c1674a",
+      "catalogName": "mikrosha",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        81.1974976,
+        600.0,
+        137.6224914
+      ],
+      "intrinsicSize": [
+        600,
+        137.6224914
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/mikrosha.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/mikrosha.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "mitchell",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mitchell-w.svg",
+      "standardSha256": "6d11f0579def5fbc382a7bc97500cae7f54cea0f84f317b0e8522c95341f7fde",
+      "catalogName": "mitchell",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        334.536011,
+        155.766006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/mitchell.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/mitchell.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "model1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/model1.svg",
+      "standardSha256": "aa1785c69d90a5e9099d75e53e618c39ef22e32d182f7c6ec85848f930afa024",
+      "catalogName": "Model 1",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3840,
+        1508
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/model1.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/model1.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "mrboom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mrboom.svg",
+      "standardSha256": "64503d0ea6c738002abb5f1079c38706e28efb1a1367febb4c4839632a4a2432",
+      "catalogName": "MrBoom",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        629.463013,
+        159.914001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/mrboom.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/mrboom.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "msxlaserdisk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/msxlaserdisk-w.svg",
+      "standardSha256": "bd61fa62adec32e1f50382b86ed6d1d2f113b9aefc7fed349e4deea2301ba1b6",
+      "catalogName": "msxlaserdisk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        442.773987,
+        213.768005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/msxlaserdisk.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/msxlaserdisk.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "namco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco.svg",
+      "standardSha256": "a26d0beaf9a0b993d077960ca2666c4ab2a542e8160433f3aed16dc42b7c690a",
+      "catalogName": "namco",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        110
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/namco.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/namco.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "namco11",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco11.svg",
+      "standardSha256": "fb4be496bd8e8098088cecd15f01b1032daa1d0c56c766dae42df7cb3636068a",
+      "catalogName": "Namco System 11",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.7215159,
+        41.5022491,
+        922.8385101,
+        79.16063589999999
+      ],
+      "intrinsicSize": [
+        922.8385101,
+        79.16063589999999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/namco11.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/namco11.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "namco12",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco12.svg",
+      "standardSha256": "767ceb52b5cb9db29a617ade113d258bf0c45bebc9040f3889becf5d7d60e843",
+      "catalogName": "Namco System 12",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.616716233881055,
+        41.397448316880286,
+        939.9401014593559,
+        79.3702375209318
+      ],
+      "intrinsicSize": [
+        939.940077716,
+        79.370235516
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/namco12.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/namco12.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "namco22",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco22.svg",
+      "standardSha256": "0e91f0139e8e63fcd1d45afcde31057830387641aa7f9bfef7a8e2d0500134dc",
+      "catalogName": "Namco System 22",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600.031982,
+        197.822998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/namco22.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/namco22.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "namco3xx",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco3xx.png",
+      "standardSha256": "ab67398eef926e6d56483a6fa761909d1c8720c0b9f48049fe5d1e47416c11b5",
+      "catalogName": "Namco 3xx",
+      "aliasOf": null,
+      "crop": [
+        13,
+        8,
+        965,
+        248
+      ],
+      "intrinsicSize": [
+        952,
+        240
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/namco3xx.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/namco3xx.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "neocdz",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/neogeocd.svg",
+      "standardSha256": "30d2e9407dbde7acdf87a9de55390c797cee241ad97757624f4fe43ec9e7e231",
+      "catalogName": "neocdz",
+      "aliasOf": "neogeocd",
+      "crop": null,
+      "intrinsicSize": [
+        1098.82996,
+        303.359985
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/neocdz.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/neocdz.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "neogeo64",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/neogeo64.svg",
+      "standardSha256": "5b13ff28ae1e736803a9358ebd7fa6a1d2c15cdb3d2fbf0b9f9e00a9bc4b14a0",
+      "catalogName": "neogeo64",
+      "aliasOf": null,
+      "crop": [
+        -2.499999982319423e-05,
+        42.674511200000005,
+        2277.80005,
+        504.9479742
+      ],
+      "intrinsicSize": [
+        2277.80005,
+        504.9479742
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/neogeo64.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/neogeo64.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "neogeomvs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/neogeomvs.svg",
+      "standardSha256": "f730cc817dad62b0b8665d28d4745f6ef247c6d2f3afd12b23abf5deced287f9",
+      "catalogName": "neogeomvs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        400,
+        150
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/neogeomvs.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/neogeomvs.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "nesj",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nesj.svg",
+      "standardSha256": "cede3d66979a0da7ca3a8e1ba2046ba6fd98f23cfe22f87ed4549deb51085007",
+      "catalogName": "nesj",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        984,
+        177
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/nesj.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/nesj.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "ngage",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ngage-w.svg",
+      "standardSha256": "99961da30abd6848e5bfc105e0ecccc50395f0388ae342b095c5149d0e8baf1d",
+      "catalogName": "N-Gage",
+      "aliasOf": null,
+      "crop": [
+        8.082495968,
+        8.082495968,
+        223.52301206400003,
+        55.178010364
+      ],
+      "intrinsicSize": [
+        223.52301206400003,
+        55.178010364
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/ngage.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/ngage.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "nichibutsu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nichibutsu-w.svg",
+      "standardSha256": "95d2ff0dd308eef47ce3ef7f444f5745f023bdf230d1086e69c084aebe6ef528",
+      "catalogName": "nichibutsu",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        793.700806,
+        188.976379
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/nichibutsu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/nichibutsu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "nintendo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nintendo.svg",
+      "standardSha256": "0afb53e24e3714449d35358a9c1d77369efdbe26997f80aa02f7ba5805f5f044",
+      "catalogName": "nintendo",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        246.341995
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/nintendo.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/nintendo.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "nmk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nmk.svg",
+      "standardSha256": "2e7fbf28531aa7a1353eff9ec5a380c130b0385cbf4dbbad70bed95a38ce6d9f",
+      "catalogName": "nmk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        431.295013,
+        156.875
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/nmk.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/nmk.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "nreader",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nreader.svg",
+      "standardSha256": "ebeda297fbb49599719be2bd868a22343d0d176c62f4c94c9b0f4d40af7b5e91",
+      "catalogName": "nreader",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.01074,
+        1125.86853
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/nreader.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/nreader.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "o2em",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/o2em.svg",
+      "standardSha256": "4c7e2eaab555421ac7e5c3a224dcc983c1425746a6025798b73d61206f7ceed4",
+      "catalogName": "o2em",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        553,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/o2em.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/o2em.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "odcommander",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/odcommander-w.svg",
+      "standardSha256": "b034af762ff2bd76bc67e39c791f2f3c485c172c309793f5c693a1711ce4d509",
+      "catalogName": "OD-Commander",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1409.823,
+        133.091995
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/odcommander.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/odcommander.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "opengoal",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/opengoal.png",
+      "standardSha256": "b65162fe10ddce2108258ef4cd02f1080623e61f4d1f1a1354fb6e2b02b6db28",
+      "catalogName": "OpenGOAL",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1450,
+        291
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/opengoal.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/opengoal.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "openjazz",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/openjazz.svg",
+      "standardSha256": "38cb59c372f3477c9fa23379b67827e5f883cf9d6245d06a7882a11cdb494358",
+      "catalogName": "Jazz Jackrabbit",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        320.105988,
+        148.744995
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/openjazz.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/openjazz.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "openlara",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/openlara.svg",
+      "standardSha256": "748bbdbd98f584b7379b5a3985cd290716be839f10683dd12f522b3758107866",
+      "catalogName": "openlara",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1077,
+        206
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/openlara.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/openlara.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "p2000t",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/p2000t.svg",
+      "standardSha256": "3f4c9829127d5c125b0c23da83ad1d3ec279e65b52eb8e1a60eba37405e4e1a3",
+      "catalogName": "p2000t",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        624,
+        358
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/p2000t.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/p2000t.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "palm",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/palm.svg",
+      "standardSha256": "7f50323c5935c4b5e821e3c75db1ebb3a1fc28c341d11b7b7f000014cfa96ad4",
+      "catalogName": "palm",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        26.482187513000003,
+        26.483198413,
+        566.878661674,
+        566.8786277739999
+      ],
+      "intrinsicSize": [
+        566.878661674,
+        566.8786277739999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/palm.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/palm.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pc60",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pc60-w.svg",
+      "standardSha256": "00cfbb8d6820f435ce87c8f0f4af8c6cfb33ab08db475e6aa7cfe1874c0ec92c",
+      "catalogName": "PC-6000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2557.69409,
+        945.101013
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pc60.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pc60.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pcenginecd",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/pce-cd.svg",
+      "standardSha256": "c6b6b8f3393786a8fe538950aab4ee00b59ee67faaecbe8a365d75b92bbb6ed1",
+      "catalogName": "pcenginecd",
+      "aliasOf": "pce-cd",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1416.69995
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pcenginecd.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pcenginecd.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pcw",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pcw-w.svg",
+      "standardSha256": "4b3aaca8625f8b7a5c05903edcbe39952eb34069883b7d4a0b079a25c8199bbe",
+      "catalogName": "Amstrad PCW",
+      "aliasOf": null,
+      "crop": [
+        -1.0000130061495085,
+        3.2281599582632716,
+        37.98186278772971,
+        11.832840041736729
+      ],
+      "intrinsicSize": [
+        379.783304064,
+        118.317395664
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pcw.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pcw.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pdark",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pdark.png",
+      "standardSha256": "8ada1d6ed14418b20aa649650ff992684ab9ebc310d55aaf4ac7e6117392e0e3",
+      "catalogName": "pdark",
+      "aliasOf": null,
+      "crop": [
+        6,
+        36,
+        1862,
+        590
+      ],
+      "intrinsicSize": [
+        1856,
+        554
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pdark.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pdark.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pecom64",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pecom64.svg",
+      "standardSha256": "8e5b0bfbfcbfca6b9a6406122d1a065046fb8013b683e1602222bd25d94f0753",
+      "catalogName": "pecom64",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        36.1999962,
+        58.2400009,
+        521.1000647999999,
+        172.5300001
+      ],
+      "intrinsicSize": [
+        521.1000647999999,
+        172.5300001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pecom64.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pecom64.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pegasus",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pegasus.png",
+      "standardSha256": "80e86952c489a69612e3a6f546646c03780f4453a8f42923d828b1a14adef6a0",
+      "catalogName": "pegasus",
+      "aliasOf": null,
+      "crop": [
+        29,
+        32,
+        571,
+        267
+      ],
+      "intrinsicSize": [
+        542,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pegasus.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pegasus.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pinballfx",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx.png",
+      "standardSha256": "ce7bc369a1b4bce778b1e763e35fe2a6638c36e1648054a0adaf4b9ec303fddb",
+      "catalogName": "pinballfx",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        900,
+        499
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pinballfx.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pinballfx.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pinballfx2",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx2.png",
+      "standardSha256": "14aae1c8f0b25d13a1a10d9207c411054eda162e0d64eab67ff9ec29924b4e5c",
+      "catalogName": "pinballfx2",
+      "aliasOf": null,
+      "crop": [
+        0,
+        18,
+        550,
+        152
+      ],
+      "intrinsicSize": [
+        550,
+        134
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pinballfx2.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pinballfx2.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pinballfx3",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx3.svg",
+      "standardSha256": "991921817ebab9562d4892db3149c3423658e2992e635e750395b5ae829eaf00",
+      "catalogName": "pinballfx3",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2194.7749,
+        456.408997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pinballfx3.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pinballfx3.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pinballm",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballm.png",
+      "standardSha256": "3f69f7533653c0f59e39a9fcf5020d31688e9da3474ce3bc1f69dd688fb8a714",
+      "catalogName": "pinballm",
+      "aliasOf": null,
+      "crop": [
+        170,
+        164,
+        1993,
+        915
+      ],
+      "intrinsicSize": [
+        1823,
+        751
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pinballm.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pinballm.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "playchoice",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/playchoice.svg",
+      "standardSha256": "3182af077a1f4322de0ef497d72c5640d773b527480072fb6192d80e3624b37f",
+      "catalogName": "playchoice",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        857.508972,
+        164.813004
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/playchoice.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/playchoice.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "plus4",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/cplus4.svg",
+      "standardSha256": "09dcc242e40fed7ecd95ff7d6b1003f2689d34aa0167e20c4c5670dea570fdf5",
+      "catalogName": "plus4",
+      "aliasOf": "cplus4",
+      "crop": null,
+      "intrinsicSize": [
+        3840,
+        1057
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/plus4.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/plus4.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "pocketstation",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pocketstation.svg",
+      "standardSha256": "2284510d08da2be27abcd027bf94a0a7b94c66ca556b166d2df63ccb88d6c64e",
+      "catalogName": "pocketstation",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3840,
+        478.666656
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/pocketstation.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/pocketstation.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "powerbomberman",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/powerbomberman.png",
+      "standardSha256": "c6d4c4b20490ea6fc47a3dbe02b786118bd6e86135914db45eaf2b5ade2b422e",
+      "catalogName": "powerbomberman",
+      "aliasOf": null,
+      "crop": [
+        2,
+        15,
+        279,
+        153
+      ],
+      "intrinsicSize": [
+        277,
+        138
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/powerbomberman.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/powerbomberman.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "projectarcade",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/projectarcade.png",
+      "standardSha256": "788b73c20823291efb0c33cdf244368b26e486b83495161d6b6ca9cab9052532",
+      "catalogName": "projectarcade",
+      "aliasOf": null,
+      "crop": [
+        23,
+        56,
+        477,
+        144
+      ],
+      "intrinsicSize": [
+        454,
+        88
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/projectarcade.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/projectarcade.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "ps4",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ps4-w.svg",
+      "standardSha256": "ad54209f9ddced2d5d51a3597cbfd7c681970acd21fe9fd15b96f7e2e14dffc7",
+      "catalogName": "PlayStation 4",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2500,
+        521
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/ps4.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/ps4.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "ps4pro",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ps4pro.svg",
+      "standardSha256": "3488723e127deade0c8af3f2cc855aca8d7f3dc681ea0d13b65c8a686ff5ab90",
+      "catalogName": "ps4pro",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3838.99902,
+        652.099976
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/ps4pro.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/ps4pro.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "psikyo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/psikyo-w.svg",
+      "standardSha256": "719013d94254604899ad31e6c863d45a3469d8ba4a58d68a71f2afae6be33de1",
+      "catalogName": "psikyo",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        501
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/psikyo.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/psikyo.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "quake3",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/quake3.svg",
+      "standardSha256": "59b6f6b1fcadd6d963c9f73306b0d1cf4fe7efc2975cd3eaba4a6111ef539d75",
+      "catalogName": "Quake III",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1063,
+        231
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/quake3.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/quake3.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "rawthrills",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/rawthrills.png",
+      "standardSha256": "5ace2a8160474be85cad36829e1d4545c437c5ab1d0ad6a756ff5384822c9101",
+      "catalogName": "Raw Thrills",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        569
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/rawthrills.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/rawthrills.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "raze",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/raze.svg",
+      "standardSha256": "75ae87457c7a24059d59d4d7b8849d4104220994ba8fa85af4ebdf3b8eb8395e",
+      "catalogName": "Raze",
+      "aliasOf": null,
+      "crop": [
+        46.25823466118813,
+        -1.8356029728076525e-06,
+        320.4002293862294,
+        81.01000367120595
+      ],
+      "intrinsicSize": [
+        320.400223172,
+        81.0100021
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/raze.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/raze.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "recordings",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/recordings-w.svg",
+      "standardSha256": "002c17bdc8dc97e00001ef4142dc5a93b73985a698c11dce0901029340a0de2d",
+      "catalogName": "Recordings",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        315.062012,
+        162.906006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/recordings.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/recordings.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "reminiscence",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/reminiscence.svg",
+      "standardSha256": "095cf392b9767e08ec9ebb72c39cf9fa59c8c2d625d3e14053185f3b6901adee",
+      "catalogName": "REminiscence",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        925,
+        151
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/reminiscence.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/reminiscence.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "retrobat_old",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/retrobat_old.svg",
+      "standardSha256": "dc630b8f0b4cc5464984cceb9b2c818de96e206c8519079bb2cf3ee7d484ef89",
+      "catalogName": "retrobat_old",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        731.291626,
+        239.99527
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/retrobat_old.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/retrobat_old.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sammy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sammy-w.svg",
+      "standardSha256": "5f78af8e49ace3faea90346b04e070167dbbae4d96b765b8a360733ea63ee4b3",
+      "catalogName": "sammy",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        568.398987,
+        175.932999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sammy.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sammy.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sc-3000",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sc-3000.svg",
+      "standardSha256": "448dfee0438da087b6b9bb24aa2b9bc34b61fee48de9e99e28d8f91087313857",
+      "catalogName": "SC-3000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.10693,
+        1022.89801
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sc-3000.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sc-3000.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sc3000",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sc3000.svg",
+      "standardSha256": "448dfee0438da087b6b9bb24aa2b9bc34b61fee48de9e99e28d8f91087313857",
+      "catalogName": "sc3000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.10693,
+        1022.89801
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sc3000.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sc3000.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sdlpop",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sdlpop.svg",
+      "standardSha256": "6f4e98ccb303b88698287f38de97c960988324a348f8bf07c1330645c787818e",
+      "catalogName": "SdlPop",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        522.698975,
+        129.270996
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sdlpop.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sdlpop.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sega",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sega.svg",
+      "standardSha256": "06e5881d1ec526782ef5a077e657330fad7c51aec84eb00244a21d4f7eea9d80",
+      "catalogName": "sega",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        165.942001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sega.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sega.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "segaclassics",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segaclassics.svg",
+      "standardSha256": "a61dfb0084429a8666a7898748d1bb5eaa4b17fa0b6914f5d515da2ceafc37cb",
+      "catalogName": "segaclassics",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/segaclassics.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/segaclassics.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "segasystem32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segasystem32.svg",
+      "standardSha256": "b6f766cc00a8dc2845af8eb85617c26aec0557baa4292501fe383a3b7a120eaf",
+      "catalogName": "segasystem32",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        833,
+        436
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/segasystem32.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/segasystem32.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "seibu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seibu.svg",
+      "standardSha256": "a91650fa82c434e6ee6e88eba66d7c6f919a21523aef54d36819cde7067649a7",
+      "catalogName": "seibu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        287.299011,
+        164.585007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/seibu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/seibu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "seibukaihatsu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seibukaihatsu.svg",
+      "standardSha256": "a91650fa82c434e6ee6e88eba66d7c6f919a21523aef54d36819cde7067649a7",
+      "catalogName": "seibukaihatsu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        287.299011,
+        164.585007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/seibukaihatsu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/seibukaihatsu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "semicom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/semicom-w.svg",
+      "standardSha256": "c706da9764acae5eaeb6e698b63f830bed8664347d2d2701eb38938d76348297",
+      "catalogName": "semicom",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        57.345000500000005,
+        600.0,
+        186.1000035
+      ],
+      "intrinsicSize": [
+        600,
+        186.1000035
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/semicom.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/semicom.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "seta",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seta.svg",
+      "standardSha256": "b33979787a66dc84c895f8508383a479620c95989682f4269f44c3c7c9a3d7fc",
+      "catalogName": "seta",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        186
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/seta.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/seta.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "setup",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/setup.svg",
+      "standardSha256": "1f66a922e08793fcbe5b33764ae13bd090c6c396bea8db9f52fa58adbc26e6b0",
+      "catalogName": "setup",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        936,
+        371
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/setup.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/setup.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "singe",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/singe.svg",
+      "standardSha256": "7ab71792d633f6602f6d97713401bf5447673f02e32ac00db0159931e4d645a6",
+      "catalogName": "Singe",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1412.28601,
+        545.138977
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/singe.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/singe.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "snes-msu",
+      "extension": ".svg",
+      "source": "ES-Theme-CarbonX-master/art/snes-msu1.svg",
+      "standardSha256": "5c5fd9134ba4d36f30875ce73f0e46eeb5ce4e9891868f908f1909c1366fc5cf",
+      "catalogName": "snes-msu",
+      "aliasOf": "snes-msu1",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        95
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/snes-msu.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/snes-msu.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "snk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/snk.svg",
+      "standardSha256": "ed7974d872f2108ba94a4dc793f7da1eb825efd614ce81b28bcc4fc60a900bc8",
+      "catalogName": "snk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000.41998,
+        229.182007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/snk.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/snk.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "soh",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/soh-w.png",
+      "standardSha256": "94c0a2d208df60519c3a3cd9d26f99f07059b290fcca4a83521dac1ceddb9da2",
+      "catalogName": "soh",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        179
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/soh.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/soh.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sonic-mania",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic-mania.svg",
+      "standardSha256": "e100b4a7e91dad5f20b609423ad45b37842f3dc1a2b22ead6d8ef4ffc0f1bf0f",
+      "catalogName": "Sonic Mania",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        360,
+        216
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sonic-mania.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sonic-mania.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "sonic3-air",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic3-air.png",
+      "standardSha256": "bed47f3a1da675c44403b278573be9d11366586ff545d469dd723f1e8aa2367a",
+      "catalogName": "Sonic 3 A.I.R.",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        465,
+        204
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/sonic3-air.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/sonic3-air.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/spinner.png",
+      "standardSha256": "38b014b526c8fec5817a0d9cf2fb55ebcb20c96e05a0991393927518a7685180",
+      "catalogName": "spinner",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1047,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/spinner.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/spinner.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "starship",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/starship.png",
+      "standardSha256": "23a7c15ff7c464dab6dd48fe9a7517a8bc4769b3e01a556c6199ef248120d982",
+      "catalogName": "starship",
+      "aliasOf": null,
+      "crop": [
+        62,
+        18,
+        3560,
+        1158
+      ],
+      "intrinsicSize": [
+        3498,
+        1140
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/starship.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/starship.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "superbroswar",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/superbroswar.svg",
+      "standardSha256": "3d3cc72506aca1c11e79582a82f6f5453f8d52f3723b1f03cb675a7d877ed66e",
+      "catalogName": "Super Mario War",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        441.041992,
+        311.355988
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/superbroswar.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/superbroswar.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "svc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/svc.svg",
+      "standardSha256": "4c540f941c22ba29150f3af6b4a084e3f4db3a4ed1581087fbad1f5d0bdb820c",
+      "catalogName": "svc",
+      "aliasOf": null,
+      "crop": [
+        51.2794502,
+        0.0,
+        296.14140580000003,
+        175.0
+      ],
+      "intrinsicSize": [
+        296.14140580000003,
+        175
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/svc.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/svc.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "switch2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/switch2.svg",
+      "standardSha256": "b50cf293623c1f180ca082becd607d70545e433d3c90826ba627415ceed605a0",
+      "catalogName": "switch2",
+      "aliasOf": null,
+      "crop": [
+        55.5850112,
+        50.263974700000006,
+        400.6532008,
+        356.3876253
+      ],
+      "intrinsicSize": [
+        400.6532008,
+        356.3876253
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/switch2.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/switch2.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "taito",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taito.svg",
+      "standardSha256": "30b59e3913710addea1ab454ca725e326d669aca74164567b446a190ded5852e",
+      "catalogName": "taito",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        554.562988,
+        183.358994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/taito.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/taito.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "taitofx1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitofx1.svg",
+      "standardSha256": "ddf7c3583545af1d8e97081ef354553eae0670bff63c645c7c446485c1037923",
+      "catalogName": "Taito FX-1",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.988787807999973,
+        19.988799808,
+        607.932312384,
+        120.02227838399999
+      ],
+      "intrinsicSize": [
+        607.932312384,
+        120.02227838399999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/taitofx1.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/taitofx1.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "taitognet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitognet.svg",
+      "standardSha256": "f2f46404e3813ad89a7bcef5e3451eb5645fe17742eefce752e44524d2b80d13",
+      "catalogName": "Taito G-Net",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        1.985600127693537,
+        18.985599122106933,
+        745.8844027135771,
+        122.02867975578417
+      ],
+      "intrinsicSize": [
+        745.884390808,
+        122.02867780799998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/taitognet.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/taitognet.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "taitox",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitox.svg",
+      "standardSha256": "8082bb22118a5b04ed01b9c7245304cff5648092668ff77e843e33add0d7d38e",
+      "catalogName": "taitox",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        710.481995,
+        162.404007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/taitox.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/taitox.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "tandy1k",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tandy1k.svg",
+      "standardSha256": "9427b0b63116baf8457aa4609e85c4945929c70fe01d3a185cf2c68df32ac0dd",
+      "catalogName": "tandy1k",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1998.03406,
+        154.343002
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/tandy1k.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/tandy1k.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "technos",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/technos-w.svg",
+      "standardSha256": "db7fac89cf0fdc08d70626c78ad93141e5d51cdadc74ef6ec37d1aed6fd39a35",
+      "catalogName": "technos",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        496.26001,
+        191.371994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/technos.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/technos.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "tecmo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tecmo.svg",
+      "standardSha256": "c40acd9e34f75e7b00cf49004d3ca25701e78f5ebd4a1faa3fe2cef16bf834f4",
+      "catalogName": "tecmo",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1000.948,
+        193.589996
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/tecmo.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/tecmo.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "tecmotps",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tecmotps.svg",
+      "standardSha256": "1e971ab1678f62f9faabddddb6d8cd19d999ee3f6378ffcce1ffc46ed2256a88",
+      "catalogName": "Tecmo TPS",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.456993614200016,
+        29.457288554199998,
+        683.7430434818,
+        101.0847510916
+      ],
+      "intrinsicSize": [
+        683.7430434818,
+        101.0847510916
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/tecmotps.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/tecmotps.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "teknoparrot",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/teknoparrot.svg",
+      "standardSha256": "3c165e099abb4f6ca22b761e05d2d9bef6b5b0457552d347fb2bdc26f26d748b",
+      "catalogName": "teknoparrot",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        393.216003,
+        165.755997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/teknoparrot.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/teknoparrot.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "theforceengine",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/theforceengine.png",
+      "standardSha256": "56c22e8ef183e0c11a4e51e0b7893228c08f2463f6ac0fc2e5d419d4b6dd4ed0",
+      "catalogName": "The Force Engine",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        849,
+        141
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/theforceengine.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/theforceengine.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "to8",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/to8.svg",
+      "standardSha256": "5315e84d02a9b34797b937bfe25a9a1acf2281b98d9684794df6dd512c34b60a",
+      "catalogName": "to8",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        986,
+        132
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/to8.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/to8.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "toaplan",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/toaplan.svg",
+      "standardSha256": "3a4ab866d60e07f6b79852b4b4a68707b62e0a0967cec1670a76f916afeeae7d",
+      "catalogName": "toaplan",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        737.52301,
+        170.539993
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/toaplan.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/toaplan.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/trackball.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/trackball.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "turrican",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/turrican.svg",
+      "standardSha256": "1f9782e39342dbdc50a5ad1af76acd0c7f8a1372e55ed97e8bc1797e2635b869",
+      "catalogName": "turrican",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1602,
+        369
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/turrican.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/turrican.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "tvgame",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tvgame.svg",
+      "standardSha256": "dffa69c6cc623dbb7cd25b0ffb706fba0ef6a209c71f56c01f684ca079746754",
+      "catalogName": "tvgame",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        818
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/tvgame.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/tvgame.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "typex",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex.svg",
+      "standardSha256": "de836e8c31e1651d6f2623130df2e0ae641780312cf160d71aa5034fddf70456",
+      "catalogName": "typex",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/typex.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/typex.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "typex2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex2.svg",
+      "standardSha256": "3166979fa28c352f2040f060b5de5443eaf84dc8b56b957105516b5b92d151c4",
+      "catalogName": "typex2",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/typex2.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/typex2.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "tyrian",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tyrian.svg",
+      "standardSha256": "5a844d6b2aaaca59e2c1720670f9e43bcb4616a74807066e50429485f2095599",
+      "catalogName": "Tyrian",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        176
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/tyrian.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/tyrian.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "universal",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/universal.svg",
+      "standardSha256": "32090801eb6e24c6d6e544edc3a6e3904f9e7b5f6e9f566691d9044f44ff09ce",
+      "catalogName": "universal",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        595.854004,
+        147.865997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/universal.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/universal.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "vemulator",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vemulator.svg",
+      "standardSha256": "d6309366ef2b198ec77e422d2db975bf375b59a899be2b99a52ede2d970afa63",
+      "catalogName": "Dreamcast VMU",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        417.868011,
+        97.9670029
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/vemulator.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/vemulator.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "vg5k",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vg5k-w.svg",
+      "standardSha256": "8805cedf9660435915c81d85356de931117eea639158b44097e03e335fde4ea9",
+      "catalogName": "vg5k",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        578.104004,
+        161.018997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/vg5k.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/vg5k.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "vircon32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vircon32-w.svg",
+      "standardSha256": "18b46cb2193444a23ffb55852892da9d4721ade9180b7d25853cd933def852fc",
+      "catalogName": "vircon32",
+      "aliasOf": null,
+      "crop": [
+        8.442339067999999,
+        9.701662268,
+        300.842372964,
+        80.455134964
+      ],
+      "intrinsicSize": [
+        300.842372964,
+        80.455134964
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/vircon32.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/vircon32.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "visco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/visco.svg",
+      "standardSha256": "9b9f3db5673018e537023e14003d1fdd21768db7e9f02f0f5e41350b5b88de03",
+      "catalogName": "visco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        664.882996,
+        161.503998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/visco.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/visco.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "vitaquake2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vitaquake2.svg",
+      "standardSha256": "6b146a0d701a5d6b95b2932a67c32c92944f3cdbed4b88ed1335fc0d851a2305",
+      "catalogName": "vitaquake2",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1457.80005,
+        452.57901
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/vitaquake2.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/vitaquake2.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "vsc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vsc.svg",
+      "standardSha256": "d8f2cb407f97631cfc7907ea405a84877ad9b2f9f551b37f46e086bd86693e4a",
+      "catalogName": "vsc",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        850.442017,
+        170.485992
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/vsc.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/vsc.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "windows_installers",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/windows_installers.svg",
+      "standardSha256": "fb37ddd4c36dca120ed5fc6b5b9364f8f4f41e683505a25517ee12d3865ebd96",
+      "catalogName": "Install a new Windows game",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1703,
+        360
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/windows_installers.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/windows_installers.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "xash3d_fwgs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/xash3d_fwgs.svg",
+      "standardSha256": "a8294b61a660a314a2390d606e45b04233f650d0a2cfc2670b3158da7b1fe890",
+      "catalogName": "xash3d_fwgs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800.046021,
+        176.475998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/xash3d_fwgs.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/xash3d_fwgs.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "xrick",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/xrick.svg",
+      "standardSha256": "88e267e9891cddb1bb39a0c7aaa164806a514c5eb8b04dba75fcea8d6d8f6042",
+      "catalogName": "xrick",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1384.02502,
+        146.309006
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/xrick.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/xrick.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "zaccariapinball",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zaccariapinball.svg",
+      "standardSha256": "955d7c495f2e06ed045141b871b8ee849d96fa1bde593d5b58c401cc6b589b3a",
+      "catalogName": "zaccariapinball",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        640,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/zaccariapinball.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/zaccariapinball.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "zinc",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zinc.png",
+      "standardSha256": "338637090696bba17b57d82ce3c6c7f99e9489a8577bb294fddc4a05cab9bc67",
+      "catalogName": "zinc",
+      "aliasOf": null,
+      "crop": [
+        14,
+        0,
+        742,
+        285
+      ],
+      "intrinsicSize": [
+        728,
+        285
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "ES-Theme-CarbonX-master/art/zinc.png",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/zinc.png"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "zn1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn1.svg",
+      "standardSha256": "91ac01789be6d2947e792c589b5c5fdc04e421a6495f6dc8562fe8a84570b900",
+      "catalogName": "Sony ZN-1",
+      "aliasOf": null,
+      "crop": [
+        8.72560050159043,
+        39.52559764235218,
+        486.94881708136705,
+        80.94880521529564
+      ],
+      "intrinsicSize": [
+        486.94880560800004,
+        80.94880330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/zn1.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/zn1.svg"
+    },
+    {
+      "theme": "ES-Theme-CarbonX-master",
+      "id": "zn2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn2.svg",
+      "standardSha256": "ff84046416873f51f673d55ace8fb86b455fab2edb8758c23662504f856e6144",
+      "catalogName": "Sony ZN-2",
+      "aliasOf": null,
+      "crop": [
+        8.59760049240435,
+        39.39759766847509,
+        507.80482320833863,
+        81.20480516304981
+      ],
+      "intrinsicSize": [
+        507.804811608,
+        81.20480330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "ES-Theme-CarbonX-master/art/zn2.svg",
+      "installedOptical": "ES-Theme-CarbonX-master/240p-logos/stock/zn2.svg"
+    }
+  ]
+}

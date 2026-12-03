@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CRT selection and safe defaults, resolved before original layout includes. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <crt240pEnabled>0</crt240pEnabled>
+    <crt240pEnabled if="${screen.width} == 320 &amp;&amp; ${screen.height} == 240">1</crt240pEnabled>
+    <crt240pEnabled ifSubset="crt240p:on">1</crt240pEnabled>
+  </variables>
+</theme>
