@@ -29,7 +29,7 @@ Author: SMD © 2024
 		</helpsystem>
 		
 	  <image name="logo">
-         <path>./../art/${system.theme}.svg</path>
+         <path>${themePath}/art/${system.theme}.png</path><path>${themePath}/art/${system.theme}.svg</path>
       </image>
 		
 	</view>
